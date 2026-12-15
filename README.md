@@ -1,8 +1,6 @@
 # SENTINEL · AI 安全知识情报系统
 
 > 智能体驱动的 AI 安全知识情报平台 —— 9 类数据源自动采集 · 三级 AI 过滤 · 7 维精准富化 · 知识图谱多跳问答
->
-> 中国电子杯第三届高校 ICT 产教融合创新大赛 · 赛题九 参赛作品（网信产业应用赛道）
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.142-009688?logo=fastapi&logoColor=white)
